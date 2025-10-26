@@ -10,14 +10,27 @@ body {
     max-width: 800px;
     margin: 0 auto;
     background-color: white;
-    padding: 30px;
+    padding: 25px;
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
+.interests-section {
+    background-color: #c4c3f5; 
+    padding: 20px;
+    margin-bottom: 30px; 
+    border-radius: 5px; 
+}
+
+.interests-section h2 {
+    color: #333; /* Darker color for the heading */
+    border-bottom: 2px solid #ddd; /* A subtle divider line */
+    padding-bottom: 5px;
+}
 .header {
     text-align: center;
-    border-bottom: 2px solid #007acc;
+    border-bottom: 5px dashed transparent; 
+    border-image: linear-gradient(to right, #FF0000, #FF7F00, #FFFF00, #00FF00, #0000FF, #4B0082, #9400D3) 1; 
     padding-bottom: 20px;
     margin-bottom: 30px;
 }
@@ -34,10 +47,18 @@ body {
     font-size: 60px;
     color: white;
 }
+.profile-pic {
+    width: 500px;
+    height: 150px;
+    border-radius: 10%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
 
 h1 {
-    color: #007acc;
+    color: #be0beb;
     margin: 10px 0;
+    font-family: Courier New, monospace;
 }
 
 h2 {
@@ -59,8 +80,15 @@ h2 {
 }
 
 .skills-list li {
-    background-color: #007acc;
-    color: white;
+    background: linear-gradient(to right,
+        #FF0000, 
+        #FF7F00, 
+        #FFFF00, 
+        #00FF00, 
+        #0000FF, 
+        #4B0082, 
+        #9400D3);
+    color: rgb(0, 0, 0);
     padding: 8px 15px;
     margin: 5px 0;
     border-radius: 5px;
